@@ -16,7 +16,9 @@ December 2014 – March 2015
 
 Past Projects:
 
-Ms. Pacman Gameplay, Northeastern University Jan. 2017 – April 2017 • Implemented various gameplays of Pacman in Ms. Pacman using popular Artificial Intelligence algorithms of uninformed search, informed search, evolutionary search and adversarial search in Python
+Ms. Pacman Gameplay, Northeastern University 
+Jan. 2017 – April 2017 
+• Implemented various gameplays of Pacman in Ms. Pacman using popular Artificial Intelligence algorithms of uninformed search, informed search, evolutionary search and adversarial search in Python
 
 Purpose of Repository: Web Development course for Summer 2 2017
 
