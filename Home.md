@@ -1,6 +1,6 @@
-**Welcome to the joshi-yesha-webdev wiki!**
-Yesha Joshi 
-Graduate Student at Northeastern University Majors: Computer Science
+# **Welcome to the joshi-yesha-webdev wiki!**
+## Yesha Joshi 
+### Graduate Student at Northeastern University Majors: Computer Science
 
 Past Experiences:
 
