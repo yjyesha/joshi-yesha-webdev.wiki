@@ -2,8 +2,8 @@
 Hungry,tired or plain bored to cook?There are times we just need to quickly find something to eat nearby.What if you were craving for a specific item or maybe you just want something surprisingly new?
 ### Solution: 
 This project allows users to find nearby eat spots based on their location. 
-The platform will make GrubHub API to enlist eateries and filter search result according to user’s geographical location using a GEO-Location API.
- Users can find and check in at eateries based on type of cuisine,dining,meal type etc. They can favourite, rate or share these Eateries. 
+The platform will make use of GrubHub API to enlist eateries and filter search result according to user’s geographical location using a GEO-Location API.
+Users can find and check in at eateries based on type of cuisine,dining,meal type etc. They can favourite, rate or share these Eateries. 
 Eatery owners can maintain their Eateries,add specials,offers,post events and respond to feedback hereby interact with their customers.
 (By extension it could offer a convenient IBM Watson Speech to Text API support to simple shout out the food craving and a bucket list to get notified about a Eatery you like and you are in the vicinity of)
 
