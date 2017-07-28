@@ -1,1 +1,1 @@
-![Class Diagram](https://github.com/yjyesha/joshi-yesha-webdev/blob/master/public/project/ClassDiagram/WebDevProjectYeshaJoshi%20(2).png)
+![Class Diagram](https://github.com/yjyesha/joshi-yesha-webdev/blob/master/public/project/ClassDiagram/WebDevProjectYeshaJoshi.png)
