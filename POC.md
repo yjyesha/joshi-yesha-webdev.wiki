@@ -1,4 +1,4 @@
-Proof of concept: [POC demo](https://joshi-yesha-webdev.herokuapp.com/project/index.html#!/)
+Proof of concept: [POC demo](https://joshi-yesha-webdev.herokuapp.com/project/Foodie/clientSide/index.html#!/)
 
 Search page:
 
