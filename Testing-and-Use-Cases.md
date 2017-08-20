@@ -32,3 +32,7 @@ Use Case 6 -
 
 Login into website (admin/admin)
 view user list and manage users
+
+Use Case -
+
+Login into website (google and facebook log in option provided for the hungry user)
